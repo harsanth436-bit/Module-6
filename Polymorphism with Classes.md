@@ -26,7 +26,47 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+# Program to demonstrate Polymorphism
 
+class Beans:
+    def type(self):
+        return "Vegetable"
+
+    def color(self):
+        return "Green"
+
+
+class Mango:
+    def type(self):
+        return "Fruit"
+
+    def color(self):
+        return "Yellow"
+
+
+# Generic function
+def show_details(item):
+    print("Type :", item.type())
+    print("Color:", item.color())
+
+
+# Creating objects
+b = Beans()
+m = Mango()
+
+show_details(b)
+print()
+
+show_details(m)
+```
 ## Output
+```
+Type : Vegetable
+Color: Green
 
+Type : Fruit
+Color: Yellow
+```
 ## Result
+Thus, the Python program to create the classes Beans and Mango and use a generic function to determine their type and color through polymorphism was executed successfully, and the expected output was obtained.
